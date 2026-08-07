@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - Stackly Cosmetics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="auth-layout">
+        <!-- Image Side -->
+        <div class="auth-image-side" style="order: 2;"> <!-- Swap sides for signup -->
+            <img src="images/hero_model.webp" alt="Model applying cosmetics">
+            <div class="auth-image-overlay">
+                <h2>Join Stackly</h2>
+                <p>Unlock exclusive benefits and personalize your skincare routine.</p>
+            </div>
+            <a href="index.html" class="auth-back-link">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+                Back to Home
+            </a>
+        </div>
+        
+        <!-- Form Side -->
+        <div class="auth-form-side" style="order: 1;">
+            <div class="auth-form-container">
+                            <button onclick="window.history.back()" style="display:inline-flex; align-items:center; gap:0.5rem; text-decoration:none; color:#666; margin-bottom:1.5rem; font-size:0.9rem; background:none; border:none; cursor:pointer; padding:0;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+                Go Back
+            </button>
+            <div class="auth-logo">
+                    <img src="images/logo-stackly.webp" alt="Stackly Logo" style="height: 35px; margin-bottom: 2rem;">
+                </div>
+                <h1 class="auth-title">Create Account</h1>
+                <p class="auth-subtitle">Join the Stackly community today.</p>
+
+                <form id="signupForm" class="auth-form">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" required placeholder="Emma Watson">
+                        <span class="error-msg" id="nameError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" required placeholder="you@example.com">
+                        <span class="error-msg" id="emailError"></span>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" required placeholder="••••••••">
+                        <div class="password-strength" id="pwdStrength"></div>
+                        <span class="error-msg" id="passwordError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="confirmPassword">Confirm Password</label>
+                        <input type="password" id="confirmPassword" required placeholder="••••••••">
+                        <span class="error-msg" id="confirmError"></span>
+                    </div>
+
+                    <button type="submit" class="auth-submit-btn">Create Account</button>
+                    
+                    <div class="form-footer">
+                        Already have an account? <a href="login.html">Log In</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/auth.js"></script>
+    <script>
+        const pwdInput = document.getElementById('password');
+        const pwdStrength = document.getElementById('pwdStrength');
+
+        pwdInput.addEventListener('input', (e) => {
+            const val = e.target.value;
+            let strength = 0;
+            if(val.length > 5) strength += 33;
+            if(val.length > 8) strength += 33;
+            if(/[A-Z]/.test(val) && /[0-9]/.test(val)) strength += 34;
+
+            pwdStrength.style.width = strength + '%';
+            if(strength < 50) pwdStrength.style.background = '#ef4444';
+            else if(strength < 80) pwdStrength.style.background = '#f59e0b';
+            else pwdStrength.style.background = '#10b981';
+        });
+
+        document.getElementById('signupForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+            const confirm = document.getElementById('confirmPassword').value;
+            let isValid = true;
+
+            if (name.trim().length < 2) {
+                document.getElementById('nameError').textContent = 'Please enter your full name';
+                isValid = false;
+            } else { document.getElementById('nameError').textContent = ''; }
+
+            if (!email.includes('@')) {
+                document.getElementById('emailError').textContent = 'Please enter a valid email address';
+                isValid = false;
+            } else { document.getElementById('emailError').textContent = ''; }
+
+            if (password.length < 6) {
+                document.getElementById('passwordError').textContent = 'Password must be at least 6 characters';
+                isValid = false;
+            } else { document.getElementById('passwordError').textContent = ''; }
+
+            if (password !== confirm) {
+                document.getElementById('confirmError').textContent = 'Passwords do not match';
+                isValid = false;
+            } else { document.getElementById('confirmError').textContent = ''; }
+
+            if (isValid) {
+                const role = email.toLowerCase().includes('admin') ? 'Admin' : 'Customer';
+                authSignup(name, email, role, password);
+                window.location.href = 'dashboard.html';
+            }
+        });
+    </script>
+</body>
+</html>
+

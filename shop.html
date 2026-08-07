@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - Stackly</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header header-dark">
+        <div class="container">
+            <a href="index.html" class="logo"><img src="images/logo-stackly.webp" alt="Stackly Logo"></a>
+            <nav class="nav-links">
+                                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="bestsellers.html">Bestsellers</a>
+                <a href="about.html">About</a>
+                <a href="benefits.html">Benefits</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="header-right" style="display: flex; align-items: center; gap: 1rem;">
+<button class="ham-btn" onclick="document.getElementById('mobile-menu').style.display='flex'" aria-label="Open menu">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+            </button>
+            <div class="header-icons">
+                <button class="icon-btn">🔍</button>
+                <button class="icon-btn">👜</button>
+                <button class="icon-btn">👤</button>
+            
+</div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="inner-hero">
+            <div class="container">
+                <h1>Shop The Collection</h1>
+                <p style="margin-top: 1rem; opacity: 0.9;">Curated natural formulas for every skin type.</p>
+            </div>
+        </section>
+
+        <!-- Filters -->
+        <section style="padding-top: 1rem; padding-bottom: 0; margin-bottom: 0;">
+            <div class="container" style="display: flex; gap: 1rem; overflow-x: auto;" id="shop-filters">
+                <button type="button" class="btn btn-dark" data-filter="all">All</button>
+                <button type="button" class="btn btn-outline" style="color: var(--color-black); border-color: var(--color-black);" data-filter="cleansers">Cleansers</button>
+                <button type="button" class="btn btn-outline" style="color: var(--color-black); border-color: var(--color-black);" data-filter="serums">Serums</button>
+                <button type="button" class="btn btn-outline" style="color: var(--color-black); border-color: var(--color-black);" data-filter="moisturizers">Moisturizers</button>
+                <button type="button" class="btn btn-outline" style="color: var(--color-black); border-color: var(--color-black);" data-filter="masks">Masks</button>
+            </div>
+        </section>
+
+        <!-- Massive Grid -->
+        <section class="section pt-0">
+            <div class="container">
+                <div class="massive-grid">
+                    <!-- Products -->
+                    <!-- Cleansers -->
+                    <div class="category-card" style="height: auto;" data-category="cleansers">
+                        <img src="images/cat_cleanser.webp" alt="Cleanser" class="cat-image" style="height: 250px;">
+                        <div style="width: 100%;">
+                            <h3 style="font-size: 1.5rem;">Pure Foam</h3>
+                            <p class="small-text">Daily gentle cleanser</p>
+                            <p style="font-size: 1.2rem; font-weight: 500; margin: 1rem 0;">$45</p>
+                            <button class="btn btn-dark" style="width: 100%;" onclick="window.location.href='404.html'">Add to Bag</button>
+                        </div>
+                    </div>
+                    <div class="category-card" style="height: auto;" data-category="cleansers">
+                        <img src="images/prod_oil.webp" alt="Oil Cleanser" class="cat-image" style="height: 250px;">
+                        <div style="width: 100%;">
+                            <h3 style="font-size: 1.5rem;">Cloud Wash</h3>
+                            <p class="small-text">Makeup remover</p>
+                            <p style="font-size: 1.2rem; font-weight: 500; margin: 1rem 0;">$55</p>
+                            <button class="btn btn-dark" style="width: 100%;" onclick="window.location.href='404.html'">Add to Bag</button>
+                        </div>
+                    </div>
+                    <div class="category-card" style="height: auto;" data-category="cleansers">
+                        <img src="images/cat_cleanser.webp" alt="Cleanser" class="cat-image" style="height: 250px;">
+                        <div style="width: 100%;">
+                            <h3 style="font-size: 1.5rem;">Botanical Cleanse</h3>
+                            <p class="small-text">Gel Cleanser</p>
+                            <p style="font-size: 1.2rem; font-weight: 500; margin: 1rem 0;">$38</p>
+                            <button class="btn btn-dark" style="width: 100%;" onclick="window.location.href='404.html'">Add to Bag</button>
+                        </div>
+                    </div>
+                    <div class="category-card" style="height: auto;" data-category="cleansers">
+                        <img src="images/prod_oil.webp" alt="Oil Cleanser" class="cat-image" style="height: 250px;">
+                        <div style="width: 100%;">
+                            <h3 style="font-size: 1.5rem;">Melting Balm</h3>
+                            <p class="small-text">Deep cleansing balm</p>
+                            <p style="font-size: 1.2rem; font-weight: 500; margin: 1rem 0;">$60</p>
+                            <button class="btn btn-dark" style="width: 100%;" onclick="window.location.href='404.html'">Add to Bag</button>
+                        </div>
+                    </div>
+
+                    <!-- Serums -->
+                    <div class="category-card" style="height: auto;" data-category="serums">
+                        <img src="images/prod_serum.webp" alt="Serum" class="cat-image" style="height: 250px;">
+                        <div style="width: 100%;">
+                            <h3 style="font-size: 1.5rem;">LumiDrop</h3>
+                            <p class="small-text">Vitamin C Serum</p>
+                            <p style="font-size: 1.2rem; font-weight: 500; margin: 1rem 0;">$120</p>
+                            <button class="btn btn-dark" style="width: 100%;" onclick="window.location.href='404.html'">Add to Bag</button>
+                        </div>
+                    </div>
+                    <div class="category-card" style="height: auto;" data-category="serums">
+                        <img src="images/prod_serum.webp" alt="Serum" class="cat-image" style="height: 250px;">
+                        <div style="width: 100%;">
+                            <h3 style="font-size: 1.5rem;">Night Repair</h3>
+                            <p class="small-text">Retinol Serum</p>
+                            <p style="font-size: 1.2rem; font-weight: 500; margin: 1rem 0;">$145</p>
+                            <button class="btn btn-dark" style="width: 100%;" onclick="window.location.href='404.html'">Add to Bag</button>
+                        </div>
+                    </div>
+                    <div class="category-card" style="height: auto;" data-category="serums">
+                        <img src="images/prod_serum.webp" alt="Serum" class="cat-image" style="height: 250px;">
+                        <div style="width: 100%;">
+                            <h3 style="font-size: 1.5rem;">HydraBoost</h3>
+                            <p class="small-text">Hyaluronic Serum</p>
+                            <p style="font-size: 1.2rem; font-weight: 500; margin: 1rem 0;">$90</p>
+                            <button class="btn btn-dark" style="width: 100%;" onclick="window.location.href='404.html'">Add to Bag</button>
+                        </div>
+                    </div>
+                    <div class="category-card" style="height: auto;" data-category="serums">
+                        <img src="images/prod_serum.webp" alt="Serum" class="cat-image" style="height: 250px;">
+                        <div style="width: 100%;">
+                            <h3 style="font-size: 1.5rem;">Clear Skin</h3>
+                            <p class="small-text">Niacinamide Drops</p>
+                            <p style="font-size: 1.2rem; font-weight: 500; margin: 1rem 0;">$85</p>
+                            <button class="btn btn-dark" style="width: 100%;" onclick="window.location.href='404.html'">Add to Bag</button>
+                        </div>
+                    </div>
+
+                    <!-- Moisturizers -->
+                    <div class="category-card" style="height: auto;" data-category="moisturizers">
+                        <img src="images/prod_cream.webp" alt="Cream" class="cat-image" style="height: 250px;">
+                        <div style="width: 100%;">
+                            <h3 style="font-size: 1.5rem;">Aqua Balance</h3>
+                            <p class="small-text">Hydrating Rose Toner</p>
+                            <p style="font-size: 1.2rem; font-weight: 500; margin: 1rem 0;">$40</p>
+                            <button class="btn btn-dark" style="width: 100%;" onclick="window.location.href='404.html'">Add to Bag</button>
+                        </div>
+                    </div>
+                    <div class="category-card" style="height: auto;" data-category="moisturizers">
+                        <img src="images/prod_cream.webp" alt="Cream" class="cat-image" style="height: 250px;">
+                        <div style="width: 100%;">
+                            <h3 style="font-size: 1.5rem;">Rose Quartz</h3>
+                            <p class="small-text">Overnight repair cream</p>
+                            <p style="font-size: 1.2rem; font-weight: 500; margin: 1rem 0;">$85</p>
+                            <button class="btn btn-dark" style="width: 100%;" onclick="window.location.href='404.html'">Add to Bag</button>
+                        </div>
+                    </div>
+                    <div class="category-card" style="height: auto;" data-category="moisturizers">
+                        <img src="images/cat_suncare.webp" alt="Suncare" class="cat-image" style="height: 250px;">
+                        <div style="width: 100%;">
+                            <h3 style="font-size: 1.5rem;">Solaris</h3>
+                            <p class="small-text">SPF 50 Tinted</p>
+                            <p style="font-size: 1.2rem; font-weight: 500; margin: 1rem 0;">$60</p>
+                            <button class="btn btn-dark" style="width: 100%;" onclick="window.location.href='404.html'">Add to Bag</button>
+                        </div>
+                    </div>
+                    <div class="category-card" style="height: auto;" data-category="moisturizers">
+                        <img src="images/prod_cream.webp" alt="Cream" class="cat-image" style="height: 250px;">
+                        <div style="width: 100%;">
+                            <h3 style="font-size: 1.5rem;">Dew Mist</h3>
+                            <p class="small-text">Setting & Refreshing</p>
+                            <p style="font-size: 1.2rem; font-weight: 500; margin: 1rem 0;">$35</p>
+                            <button class="btn btn-dark" style="width: 100%;" onclick="window.location.href='404.html'">Add to Bag</button>
+                        </div>
+                    </div>
+
+                    <!-- Masks -->
+                    <div class="category-card" style="height: auto;" data-category="masks">
+                        <img src="images/cat_exfoliator.webp" alt="Mask" class="cat-image" style="height: 250px;">
+                        <div style="width: 100%;">
+                            <h3 style="font-size: 1.5rem;">Earth Polish</h3>
+                            <p class="small-text">Walnut shell scrub</p>
+                            <p style="font-size: 1.2rem; font-weight: 500; margin: 1rem 0;">$50</p>
+                            <button class="btn btn-dark" style="width: 100%;" onclick="window.location.href='404.html'">Add to Bag</button>
+                        </div>
+                    </div>
+                    <div class="category-card" style="height: auto;" data-category="masks">
+                        <img src="images/cat_exfoliator.webp" alt="Mask" class="cat-image" style="height: 250px;">
+                        <div style="width: 100%;">
+                            <h3 style="font-size: 1.5rem;">Clay Detox</h3>
+                            <p class="small-text">Purifying Face Mask</p>
+                            <p style="font-size: 1.2rem; font-weight: 500; margin: 1rem 0;">$45</p>
+                            <button class="btn btn-dark" style="width: 100%;" onclick="window.location.href='404.html'">Add to Bag</button>
+                        </div>
+                    </div>
+                    <div class="category-card" style="height: auto;" data-category="masks">
+                        <img src="images/cat_exfoliator.webp" alt="Mask" class="cat-image" style="height: 250px;">
+                        <div style="width: 100%;">
+                            <h3 style="font-size: 1.5rem;">Honey Glow</h3>
+                            <p class="small-text">Hydrating Sheet Mask</p>
+                            <p style="font-size: 1.2rem; font-weight: 500; margin: 1rem 0;">$20</p>
+                            <button class="btn btn-dark" style="width: 100%;" onclick="window.location.href='404.html'">Add to Bag</button>
+                        </div>
+                    </div>
+                    <div class="category-card" style="height: auto;" data-category="masks">
+                        <img src="images/cat_exfoliator.webp" alt="Mask" class="cat-image" style="height: 250px;">
+                        <div style="width: 100%;">
+                            <h3 style="font-size: 1.5rem;">Gel Rescue</h3>
+                            <p class="small-text">Soothing Aloe Mask</p>
+                            <p style="font-size: 1.2rem; font-weight: 500; margin: 1rem 0;">$35</p>
+                            <button class="btn btn-dark" style="width: 100%;" onclick="window.location.href='404.html'">Add to Bag</button>
+                        </div>
+                    </div>
+</div>
+            </div>
+        </section>
+        
+        <!-- Mid-page Banner -->
+        <section class="section green-banner">
+            <div class="green-flex">
+                <div class="green-text" style="flex: 2;">
+                    <h2>Build Your Perfect Routine</h2>
+                    <p>Not sure where to start? Take our 2-minute skin quiz to find the perfect products tailored to your unique skin concerns.</p>
+                    <a href="404.html" class="btn">Take the Quiz</a>
+                </div>
+                <div class="green-image" style="flex: 1;">
+                    <img src="images/green_banner.webp" alt="Organic skincare" style="min-height: 400px;">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <img src="images/logo-stackly.webp" alt="Stackly Logo">
+                    </a>
+                    <p>Become a Part of the Stackly Family<br>Where Your Glowing Journey Begins with Purpose</p>
+                    <a href="404.html" class="btn">Community</a>
+                </div>
+                <div class="footer-links-grid">
+                    <div class="footer-col">
+                        <h4>Explore</h4>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="shop.html">Shop</a></li>
+                            <li><a href="bestsellers.html">Bestsellers</a></li>
+                            <li><a href="about.html">About</a></li>
+                            <li><a href="benefits.html">Benefits</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Support</h4>
+                        <ul>
+                            <li><a href="404.html">Shipping & Return</a></li>
+                            <li><a href="404.html">Terms Of Sale</a></li>
+                            <li><a href="404.html">Privacy Policy</a></li>
+                            <li><a href="404.html">Cookies Settings</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Keep in Touch</h4>
+                        <div class="footer-address">
+                            Address: MMR Complex,<br>Chinna Thirupathi,<br>near Chinna Muniyappan Kovil,<br>Salem, Tamil Nadu - 636008
+                        </div>
+                        <div class="footer-socials">
+                            <a href="404.html" aria-label="Instagram"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-instagram"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+                            <a href="404.html" aria-label="Facebook"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-facebook"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+                            <a href="404.html" aria-label="Twitter"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-twitter"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+    <script src="js/auth.js"></script>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    const filters = document.querySelectorAll('#shop-filters button');
+    const products = document.querySelectorAll('.massive-grid .category-card');
+
+    if (filters.length > 0 && products.length > 0) {
+        filters.forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                e.preventDefault();
+                
+                // Update active state of buttons
+                filters.forEach(f => {
+                    f.classList.remove('btn-dark');
+                    f.classList.add('btn-outline');
+                });
+                btn.classList.remove('btn-outline');
+                btn.classList.add('btn-dark');
+
+                const filter = btn.getAttribute('data-filter');
+
+                products.forEach(product => {
+                    if (filter === 'all' || product.getAttribute('data-category') === filter) {
+                        product.style.display = 'block';
+                    } else {
+                        product.style.display = 'none';
+                    }
+                });
+            });
+        });
+    }
+});
+</script>
+
+
+    <!-- Mobile Nav Overlay -->
+    <div id="mobile-menu" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:var(--color-brown);z-index:9999;flex-direction:column;justify-content:center;align-items:center;gap:0.5rem;">
+        <button onclick="document.getElementById('mobile-menu').style.display='none'" style="position:absolute;top:1.5rem;right:1.5rem;background:transparent;border:none;color:white;font-size:2rem;cursor:pointer;line-height:1;">&#10005;</button>
+        <img src="images/logo-stackly.webp" alt="Stackly" style="height:30px;filter:brightness(0) invert(1);margin-bottom:2rem;">
+        <a href="index.html" style="color:white;font-family:var(--font-elegant);font-size:1.8rem;text-decoration:none;padding:0.5rem 2rem;">Home</a>
+        <a href="shop.html" style="color:white;font-family:var(--font-elegant);font-size:1.8rem;text-decoration:none;padding:0.5rem 2rem;">Shop</a>
+        <a href="bestsellers.html" style="color:white;font-family:var(--font-elegant);font-size:1.8rem;text-decoration:none;padding:0.5rem 2rem;">Bestsellers</a>
+        <a href="about.html" style="color:white;font-family:var(--font-elegant);font-size:1.8rem;text-decoration:none;padding:0.5rem 2rem;">About</a>
+        <a href="benefits.html" style="color:white;font-family:var(--font-elegant);font-size:1.8rem;text-decoration:none;padding:0.5rem 2rem;">Benefits</a>
+        <a href="contact.html" style="color:white;font-family:var(--font-elegant);font-size:1.8rem;text-decoration:none;padding:0.5rem 2rem;">Contact</a>
+    </div>
+</body>
+</html>
+

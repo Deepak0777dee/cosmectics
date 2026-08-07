@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stackly - Glow Naturally</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="images/logo-stackly.webp" alt="Stackly Logo">
+            </a>
+            
+            <nav class="nav-links">
+                                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="bestsellers.html">Bestsellers</a>
+                <a href="about.html">About</a>
+                <a href="benefits.html">Benefits</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            
+            <div class="header-right" style="display: flex; align-items: center; gap: 1rem;">
+<button class="ham-btn" onclick="document.getElementById('mobile-menu').style.display='flex'" aria-label="Open menu">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+            </button>
+            <div class="header-icons">
+                <button class="icon-btn">👜</button>
+                <div class="divider">
+</div>
+            </div>
+                <button class="icon-btn">👤</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <!-- Center model image -->
+            <img src="images/hero_model.webp" alt="Model applying Stackly skincare" class="hero-bg-img">
+            
+            <!-- Left side: tagline + CTA -->
+            <div class="hero-tagline">
+                <p class="hero-subtitle">✦ Natural Skincare Ritual</p>
+                <h1>Glow<br>Naturally<br>Feel<br>Exceptionally</h1>
+                <a href="shop.html" class="hero-shop-btn">Shop Now</a>
+            </div>
+
+            <!-- Right side: video card -->
+            <div class="hero-video-card">
+                <div class="hero-video-thumb">
+                    <img src="images/testimonial.webp" alt="Skincare tutorial">
+                    <span class="hero-play-btn">▶</span>
+                </div>
+                <p class="hero-video-text">Because beauty<br>should feel as good.</p>
+            </div>
+
+            <!-- Bottom-right product card -->
+            <div class="hero-product-card">
+                <img src="images/prod_serum.webp" alt="Featured product">
+                <div class="hero-product-info">
+                    <span class="hero-product-name">LumiDrop Serum</span>
+                    <span class="hero-product-price">$120</span>
+                </div>
+            </div>
+
+            <!-- Bottom trust bar -->
+            <div class="hero-trust-bar">
+                <div class="trust-item">
+                    <span class="trust-num">50K+</span>
+                    <span class="trust-label">Happy Customers</span>
+                </div>
+                <div class="trust-divider"></div>
+                <div class="trust-item">
+                    <span class="trust-num">100%</span>
+                    <span class="trust-label">Organic Ingredients</span>
+                </div>
+                <div class="trust-divider"></div>
+                <div class="trust-item">
+                    <span class="trust-num">4.9★</span>
+                    <span class="trust-label">Average Rating</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quote Section -->
+        <section class="section text-center">
+            <div class="container">
+                <h2 class="ritual-quote">
+                    Skincare isn't just a ✨🍊 routine it's a ritual. A quiet pause between chaos and calm.
+                </h2>
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section class="section pt-0">
+            <div class="container">
+                <div class="categories-grid">
+                    <a href="shop.html" class="category-card">
+                        <img src="images/cat_cleanser.webp" alt="Cleanser" class="cat-image">
+                        <div class="cat-label"><span>the</span> Cleansers</div>
+                        <div class="cat-arrow">➔</div>
+                    </a>
+                    <a href="shop.html" class="category-card">
+                        <img src="images/cat_exfoliator.webp" alt="Exfoliator" class="cat-image">
+                        <div class="cat-label"><span>the</span> Exfoliator</div>
+                        <div class="cat-arrow">➔</div>
+                    </a>
+                    <a href="shop.html" class="category-card">
+                        <img src="images/cat_suncare.webp" alt="Sun Care" class="cat-image">
+                        <div class="cat-label"><span>the</span> Sun Care</div>
+                        <div class="cat-arrow">➔</div>
+                    </a>
+                    <a href="shop.html" class="category-card">
+                        <img src="images/cat_toner.webp" alt="Toner" class="cat-image">
+                        <div class="cat-label"><span>the</span> Toners</div>
+                        <div class="cat-arrow">➔</div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Feature Banner 1 -->
+        <section class="section">
+            <div class="container feature-flex">
+                <div class="feature-text">
+                    <h2>Say farewell to tired, lifeless skin and welcome a radiance that feels as good as it looks.</h2>
+                    <a href="shop.html" class="btn btn-dark">Shop Now</a>
+                </div>
+                <div class="feature-image">
+                    <img src="images/feature_pink.webp" alt="Stackly pink radiance bottle">
+                </div>
+            </div>
+        </section>
+
+        <!-- Muted Green Banner -->
+        <section class="section green-banner">
+            <div class="green-flex">
+                <div class="green-image">
+                    <img src="images/green_banner.webp" alt="Organic skincare flatlay">
+                </div>
+                <div class="green-text">
+                    <h2>Because You<br>Deserve Effortless<br>Beauty</h2>
+                    <p>Gentle yet effective formulas tailored to every skin concern. No harsh chemicals, no hidden compromises.</p>
+                    <a href="shop.html" class="btn">Shop Now</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Visual Storytelling -->
+        <section class="section visual-story">
+            <div class="container">
+                <h2 class="text-center">Lightweight, breathable<br>formulas that work with your<br>skin, not against it</h2>
+                <div class="story-grid">
+                    <div>
+                        <img src="images/prod_cream.webp" alt="Clean skin jar" class="story-img-small">
+                        <p class="small-text">True beauty starts beneath the surface in how you feel, how you care, and how you treat yourself.</p>
+                    </div>
+                    <div class="text-center">
+                        <img src="images/story_face.webp" alt="Face with swatches" class="story-img-large">
+                        <a href="shop.html" class="btn btn-dark" style="margin-top: 3rem;">Shop Now</a>
+                    </div>
+                    <div style="margin-top: 8rem;">
+                        <p class="small-text" style="margin-bottom: 1.5rem;">We believe that glowing skin is a reflection of how well you're treating yourself inside and out.</p>
+                        <img src="images/prod_mist.webp" alt="Toner" class="story-img-small">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product ZigZag -->
+        <section class="section">
+            <div class="container">
+                <h2 class="text-center zigzag-title">Your skin deserves more than a routine<br>it deserves a ritual rooted in care,<br>clarity, and confidence.</h2>
+                
+                <div class="product-zigzag-wrap">
+                    
+                    <!-- Row 1 -->
+                    <div class="zig-row">
+                        <div class="zig-col">
+                            <div class="zig-card">
+                                <img src="images/prod_serum.webp" alt="LumiDrop" class="zig-card-img">
+                                <div class="zig-card-content">
+                                    <h3>LumiDrop</h3>
+                                    <p>LumiDrop is a lightweight, fast-absorbing serum infused with powerful brightening agents like Vitamin C.</p>
+                                    <div class="price">$720</div>
+                                    <div class="zig-card-actions">
+                                        <button class="btn-buy">Buy Now</button>
+                                        <button class="btn-heart">♡</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="zig-col zig-arrow-col">
+                            <svg class="zig-arrow" viewBox="0 0 100 150" preserveAspectRatio="none">
+                                <path d="M 0 30 Q 80 10 90 140" fill="none" stroke="#888" stroke-width="1" />
+                                <polygon points="87,135 93,135 90,145" fill="#888" />
+                            </svg>
+                        </div>
+                    </div>
+                    
+                    <!-- Row 2 -->
+                    <div class="zig-row">
+                        <div class="zig-col zig-text">
+                            <div class="star">✦</div>
+                            <p>Beyond routine your skin deserves a ritual of gentle care, clear intention, and quiet confidence.</p>
+                            <img src="images/testimonial.webp" alt="Face">
+                            <span class="small-text">It deserves a mindful ritual infused with care, clarity, and lasting confidence.</span>
+                        </div>
+                        <div class="zig-col">
+                            <div class="zig-card">
+                                <img src="images/prod_oil.webp" alt="LunarGlow" class="zig-card-img">
+                                <div class="zig-card-content">
+                                    <h3>LunarGlow</h3>
+                                    <p>LunarGlow is an indulgent overnight serum designed to restore and renew your skin while you rest.</p>
+                                    <div class="price">$1000</div>
+                                    <div class="zig-card-actions">
+                                        <button class="btn-buy">Buy Now</button>
+                                        <button class="btn-heart">♡</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Row 3 -->
+                    <div class="zig-row">
+                        <div class="zig-col">
+                            <div class="zig-card">
+                                <img src="images/cat_toner.webp" alt="PureKin" class="zig-card-img">
+                                <div class="zig-card-content">
+                                    <h3>PureKin</h3>
+                                    <p>Discover the power of nature with PureKin, your skin's first step toward purity and clarity.</p>
+                                    <div class="price">$800</div>
+                                    <div class="zig-card-actions">
+                                        <button class="btn-buy">Buy Now</button>
+                                        <button class="btn-heart">♡</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="zig-col zig-arrow-col">
+                            <svg class="zig-arrow" viewBox="0 0 100 150" preserveAspectRatio="none">
+                                <path d="M 0 30 Q 80 10 90 140" fill="none" stroke="#888" stroke-width="1" />
+                                <polygon points="87,135 93,135 90,145" fill="#888" />
+                            </svg>
+                        </div>
+                    </div>
+
+                    <!-- Row 4 -->
+                    <div class="zig-row">
+                        <div class="zig-col zig-text">
+                            <div class="star">✦</div>
+                            <p>More than just steps, your skincare should be a ritual of self-respect, radiant clarity, and unshakable confidence.</p>
+                            <img src="images/story_face.webp" alt="Face">
+                            <span class="small-text">Your skin isn't a task, it's a canvas. Treat it with care, clarity, and confidence every day.</span>
+                        </div>
+                        <div class="zig-col">
+                            <div class="zig-card">
+                                <img src="images/prod_mist.webp" alt="BotaGlow" class="zig-card-img">
+                                <div class="zig-card-content">
+                                    <h3>BotaGlow</h3>
+                                    <p>BotaGlow is your skin's daily glow ritual, a plant-powered serum infused with nature's most nourishing elements.</p>
+                                    <div class="price">$550</div>
+                                    <div class="zig-card-actions">
+                                        <button class="btn-buy">Buy Now</button>
+                                        <button class="btn-heart">♡</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                
+                <div class="text-center" style="margin-top: 6rem;">
+                    <a href="shop.html" class="btn btn-dark">Shop More</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Unleash Carousel Section -->
+        <section class="section unleash-section animate-on-scroll">
+            <div class="container">
+                <h2 class="text-center unleash-title">Unleash your inner glow with Stackly, the beauty<br>essential that brings out the luminous,<br>confident muse within you.</h2>
+                
+                <div class="unleash-nav">
+                    <button class="nav-arrow" id="unleash-prev">‹</button>
+                    <button class="nav-arrow" id="unleash-next">›</button>
+                </div>
+                
+                <div class="unleash-carousel-wrapper">
+                    <div class="unleash-carousel" id="unleash-carousel">
+                        <!-- Card 1 -->
+                        <div class="unleash-carousel-card">
+                            <img src="images/feature_pink.webp" class="unleash-img" alt="Pink Jar">
+                            <div class="unleash-price">$550</div>
+                            <button class="unleash-heart">♡</button>
+                            <button class="unleash-buy">Buy Now</button>
+                        </div>
+                        <!-- Card 2 -->
+                        <div class="unleash-carousel-card">
+                            <img src="images/green_banner.webp" class="unleash-img" style="object-position: center;" alt="Green foam">
+                            <button class="unleash-buy">Buy Now</button>
+                        </div>
+                        <!-- Card 3 -->
+                        <div class="unleash-carousel-card">
+                            <img src="images/cat_toner.webp" class="unleash-img" alt="Blue water">
+                            <button class="unleash-buy">Buy Now</button>
+                        </div>
+                        <!-- Card 4 (extra for scrolling) -->
+                        <div class="unleash-carousel-card">
+                            <img src="images/cat_cleanser.webp" class="unleash-img" alt="Cleanser">
+                            <button class="unleash-buy">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonial Section -->
+        <section class="section testimonial-section">
+            <div class="container test-flex">
+                <div class="test-quote">
+                    "I'm absolutely in love with this product. From the very first use, I noticed a visible difference in the texture and glow of my skin. It feels lightweight, absorbs quickly."
+                    <div class="test-author"><b>Leaxbarto Fecus</b><br>CEO Of Mango Digity</div>
+                </div>
+                <div class="test-img">
+                    <img src="images/testimonial.webp" alt="Testimonial author">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <img src="images/logo-stackly.webp" alt="Stackly Logo">
+                    </a>
+                    <p>Become a Part of the Stackly Family<br>Where Your Glowing Journey Begins with Purpose</p>
+                    <a href="404.html" class="btn">Community</a>
+                </div>
+                <div class="footer-links-grid">
+                    <div class="footer-col">
+                        <h4>Explore</h4>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="shop.html">Shop</a></li>
+                            <li><a href="bestsellers.html">Bestsellers</a></li>
+                            <li><a href="about.html">About</a></li>
+                            <li><a href="benefits.html">Benefits</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Support</h4>
+                        <ul>
+                            <li><a href="404.html">Shipping & Return</a></li>
+                            <li><a href="404.html">Terms Of Sale</a></li>
+                            <li><a href="404.html">Privacy Policy</a></li>
+                            <li><a href="404.html">Cookies Settings</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Keep in Touch</h4>
+                        <div class="footer-address">
+                            Address: MMR Complex,<br>Chinna Thirupathi,<br>near Chinna Muniyappan Kovil,<br>Salem, Tamil Nadu - 636008
+                        </div>
+                        <div class="footer-socials">
+                            <a href="404.html" aria-label="Instagram"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-instagram"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+                            <a href="404.html" aria-label="Facebook"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-facebook"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+                            <a href="404.html" aria-label="Twitter"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-twitter"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+    <script src="js/auth.js"></script>
+
+
+    <!-- Mobile Nav Overlay -->
+    <div id="mobile-menu" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:var(--color-brown);z-index:9999;flex-direction:column;justify-content:center;align-items:center;gap:0.5rem;">
+        <button onclick="document.getElementById('mobile-menu').style.display='none'" style="position:absolute;top:1.5rem;right:1.5rem;background:transparent;border:none;color:white;font-size:2rem;cursor:pointer;line-height:1;">&#10005;</button>
+        <img src="images/logo-stackly.webp" alt="Stackly" style="height:30px;filter:brightness(0) invert(1);margin-bottom:2rem;">
+        <a href="index.html" style="color:white;font-family:var(--font-elegant);font-size:1.8rem;text-decoration:none;padding:0.5rem 2rem;">Home</a>
+        <a href="shop.html" style="color:white;font-family:var(--font-elegant);font-size:1.8rem;text-decoration:none;padding:0.5rem 2rem;">Shop</a>
+        <a href="bestsellers.html" style="color:white;font-family:var(--font-elegant);font-size:1.8rem;text-decoration:none;padding:0.5rem 2rem;">Bestsellers</a>
+        <a href="about.html" style="color:white;font-family:var(--font-elegant);font-size:1.8rem;text-decoration:none;padding:0.5rem 2rem;">About</a>
+        <a href="benefits.html" style="color:white;font-family:var(--font-elegant);font-size:1.8rem;text-decoration:none;padding:0.5rem 2rem;">Benefits</a>
+        <a href="contact.html" style="color:white;font-family:var(--font-elegant);font-size:1.8rem;text-decoration:none;padding:0.5rem 2rem;">Contact</a>
+    </div>
+</body>
+</html>
+
