@@ -37,7 +37,7 @@
                 <form id="signupForm" class="auth-form">
                     <div class="form-group">
                         <label for="name">Full Name</label>
-                        <input type="text" id="name" required placeholder="Emma Watson">
+                        <input type="text" id="name" required placeholder="Emma Watson" pattern="[A-Za-z\s]+" title="Only alphabets and spaces are allowed">
                         <span class="error-msg" id="nameError"></span>
                     </div>
 
@@ -46,17 +46,35 @@
                         <input type="email" id="email" required placeholder="you@example.com">
                         <span class="error-msg" id="emailError"></span>
                     </div>
+
+                    <div class="form-group">
+                        <label for="role">Account Role</label>
+                        <select id="role" required style="width: 100%; padding: 0.8rem; border: 1px solid #ddd; border-radius: 5px; font-family: var(--font-body); font-size: 0.9rem; margin-top: 0.5rem; background: #fff;">
+                            <option value="Admin">Admin</option>
+                            <option value="Staff">Staff</option>
+                        </select>
+                    </div>
                     
                     <div class="form-group">
                         <label for="password">Password</label>
-                        <input type="password" id="password" required placeholder="••••••••">
+                        <div style="position: relative;">
+                            <input type="password" id="password" required placeholder="••••••••" style="padding-right: 40px; box-sizing: border-box;">
+                            <button type="button" onclick="togglePasswordVisibility('password', this)" style="position: absolute; right: 10px; top: 50%; transform: translateY(-50%); background: none; border: none; cursor: pointer; color: #666; display: flex; align-items: center; justify-content: center;">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                        </div>
                         <div class="password-strength" id="pwdStrength"></div>
                         <span class="error-msg" id="passwordError"></span>
                     </div>
 
                     <div class="form-group">
                         <label for="confirmPassword">Confirm Password</label>
-                        <input type="password" id="confirmPassword" required placeholder="••••••••">
+                        <div style="position: relative;">
+                            <input type="password" id="confirmPassword" required placeholder="••••••••" style="padding-right: 40px; box-sizing: border-box;">
+                            <button type="button" onclick="togglePasswordVisibility('confirmPassword', this)" style="position: absolute; right: 10px; top: 50%; transform: translateY(-50%); background: none; border: none; cursor: pointer; color: #666; display: flex; align-items: center; justify-content: center;">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                        </div>
                         <span class="error-msg" id="confirmError"></span>
                     </div>
 
@@ -72,6 +90,17 @@
 
     <script src="js/auth.js"></script>
     <script>
+        function togglePasswordVisibility(id, btn) {
+            const input = document.getElementById(id);
+            if (input.type === 'password') {
+                input.type = 'text';
+                btn.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.747 10.747 0 0 1-1.444 2.49"/><path d="M14.084 14.158a3 3 0 0 1-4.242-4.242"/><path d="M17.479 17.499a10.75 10.75 0 0 1-15.417-5.151 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.446-5.143"/><path d="m2 2 20 20"/></svg>';
+            } else {
+                input.type = 'password';
+                btn.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/></svg>';
+            }
+        }
+
         const pwdInput = document.getElementById('password');
         const pwdStrength = document.getElementById('pwdStrength');
 
@@ -97,8 +126,9 @@
             const confirm = document.getElementById('confirmPassword').value;
             let isValid = true;
 
-            if (name.trim().length < 2) {
-                document.getElementById('nameError').textContent = 'Please enter your full name';
+            const namePattern = /^[A-Za-z\s]+$/;
+            if (name.trim().length < 2 || !namePattern.test(name)) {
+                document.getElementById('nameError').textContent = 'Please enter a valid full name (alphabets only)';
                 isValid = false;
             } else { document.getElementById('nameError').textContent = ''; }
 
@@ -118,9 +148,9 @@
             } else { document.getElementById('confirmError').textContent = ''; }
 
             if (isValid) {
-                const role = email.toLowerCase().includes('admin') ? 'Admin' : 'Customer';
+                const role = document.getElementById('role').value;
                 authSignup(name, email, role, password);
-                window.location.href = 'dashboard.html';
+                window.location.href = 'login.html';
             }
         });
     </script>

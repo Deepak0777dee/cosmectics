@@ -34,6 +34,11 @@
                 <h1 class="auth-title">Log In</h1>
                 <p class="auth-subtitle">Enter your details to access your account.</p>
 
+                <div class="login-tabs" style="display: flex; gap: 1rem; margin-bottom: 2rem; border-bottom: 1px solid #eee; padding-bottom: 0.5rem;">
+                    <button class="login-tab active" data-role="Admin" type="button" style="background: none; border: none; font-size: 1rem; font-weight: 500; cursor: pointer; color: var(--color-brown); border-bottom: 2px solid var(--color-brown); padding-bottom: 0.5rem;">Admin Login</button>
+                    <button class="login-tab" data-role="Staff" type="button" style="background: none; border: none; font-size: 1rem; font-weight: 500; cursor: pointer; color: #666; padding-bottom: 0.5rem;">Staff Login</button>
+                </div>
+
                 <form id="loginForm" class="auth-form">
                     <div class="form-group">
                         <label for="email">Email Address</label>
@@ -67,6 +72,24 @@
 
     <script src="js/auth.js"></script>
     <script>
+        let currentRole = 'Admin';
+        
+        document.querySelectorAll('.login-tab').forEach(tab => {
+            tab.addEventListener('click', (e) => {
+                document.querySelectorAll('.login-tab').forEach(t => {
+                    t.classList.remove('active');
+                    t.style.color = '#666';
+                    t.style.borderBottom = 'none';
+                });
+                
+                e.target.classList.add('active');
+                e.target.style.color = 'var(--color-brown)';
+                e.target.style.borderBottom = '2px solid var(--color-brown)';
+                
+                currentRole = e.target.getAttribute('data-role');
+            });
+        });
+
         document.getElementById('loginForm').addEventListener('submit', function(e) {
             e.preventDefault();
             
@@ -90,12 +113,8 @@
             }
 
             if (isValid) {
-                // Simulate login API call & check admin logic
-                // If email contains "admin", assign Admin role, else Customer
-                const role = email.toLowerCase().includes('admin') ? 'Admin' : 'Customer';
-                
                 // Call auth login
-                authLogin('Demo User', email, role, password);
+                authLogin(currentRole + ' User', email, currentRole, password);
                 
                 // Redirect everyone to dashboard (RBAC handles permissions)
                 window.location.href = 'dashboard.html';
