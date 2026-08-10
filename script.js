@@ -15,11 +15,13 @@ document.addEventListener('DOMContentLoaded', () => {
   const nextBtn = document.getElementById('unleash-next');
 
   if (carousel && prevBtn && nextBtn) {
-    const cardWidth = 350 + 32; // card width + gap (2rem = 32px roughly)
     let currentPosition = 0;
 
     nextBtn.addEventListener('click', () => {
+      const card = carousel.querySelector('.unleash-carousel-card');
+      const cardWidth = card ? card.offsetWidth + 32 : 382;
       const maxScroll = (carousel.children.length * cardWidth) - carousel.parentElement.clientWidth;
+      
       if (currentPosition < maxScroll) {
         currentPosition += cardWidth;
         if (currentPosition > maxScroll) currentPosition = maxScroll;
@@ -28,6 +30,9 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     prevBtn.addEventListener('click', () => {
+      const card = carousel.querySelector('.unleash-carousel-card');
+      const cardWidth = card ? card.offsetWidth + 32 : 382;
+      
       if (currentPosition > 0) {
         currentPosition -= cardWidth;
         if (currentPosition < 0) currentPosition = 0;
